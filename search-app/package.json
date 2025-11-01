@@ -1,0 +1,16 @@
+{
+  "name": "search-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "parcel index.html",
+  "build": "parcel build index.html --public-url ./"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@pnotify/core": "^5.2.0",
+    "parcel": "^2.16.0"
+  }
+}
